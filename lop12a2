@@ -1,0 +1,268 @@
+<!-- Dán toàn bộ vào Google Sites: Chèn > Nhúng > Mã nhúng. Đặt chiều cao khối nhúng khoảng 850px. -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THPT Phước Hòa - Bóng chuyền</title>
+<style>html,body{margin:0;padding:0;background:#F4F7FF}</style>
+</head>
+<body>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+.ph{--navy:#16398A;--blue:#2F5FC4;--ink:#12275C;--soft:#EEF3FF;--mut:#52628C;font-family:"Be Vietnam Pro",Arial,sans-serif;color:var(--ink);background:#F4F7FF;line-height:1.55}
+.ph *{box-sizing:border-box}.ph a{text-decoration:none;color:inherit}.ph button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.ph :focus-visible{outline:3px solid #E4472B;outline-offset:2px}
+.ph .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;padding:12px 36px;background:rgba(255,255,255,.93);backdrop-filter:blur(8px);box-shadow:0 2px 18px -10px rgba(18,39,92,.5)}
+.ph .logo{display:flex;align-items:center;gap:12px;padding-right:22px;border-right:1px solid #B9C4DE}
+.ph .logo small{display:block;font-size:12px}.ph .logo b{font-size:21px;font-weight:600;line-height:1}
+.ph .nav{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
+.ph .nav button{padding:9px 16px;border-radius:999px;font-weight:500;font-size:15px;white-space:nowrap;transition:background .2s}
+.ph .nav button:hover{background:var(--soft)}.ph .nav button.on{background:var(--navy);color:#fff}
+.ph .login{background:var(--navy);color:#fff;padding:11px 22px;border-radius:999px;font-weight:500;font-size:15px;display:flex;gap:8px;align-items:center}
+.ph .v{display:none;animation:fi .35s ease}.ph .v.on{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ph .hero{position:relative;height:500px;background:linear-gradient(#6F90DD 0%,#B2C3EE 40%,#F1D8C6 78%,#F7C48B 100%);overflow:hidden}
+.ph .hero svg.scene{position:absolute;right:0;bottom:0;width:62%;height:100%}
+.ph .hero .ball{position:absolute;left:-70px;bottom:-100px;width:280px;opacity:.9}
+.ph .txt{position:absolute;left:5%;top:8%;z-index:2;font-style:italic}
+.ph .school{font:36px "Brush Script MT","Segoe Script",cursive;color:var(--navy);display:inline-block;transform:rotate(-4deg)}
+.ph h1{margin:4px 0 0;font-size:clamp(44px,6.4vw,92px);font-weight:900;line-height:1;color:var(--navy);transform:skewX(-6deg)}
+.ph .txt h2{margin:10px 0 0;font-size:clamp(26px,3.5vw,50px);font-weight:800;line-height:1.1;color:var(--navy);transform:skewX(-6deg)}
+.ph .txt h2 span{color:var(--blue);display:block;margin-left:34px}
+.ph .more{display:inline-flex;align-items:center;gap:14px;margin-top:26px;background:var(--navy);color:#fff;padding:15px 28px;border-radius:999px;font-weight:500;font-style:normal;box-shadow:0 12px 24px -10px #16398A;transition:transform .2s}
+.ph .more:hover{transform:translateX(4px)}
+.ph .feat{position:relative;z-index:3;margin:-48px 5% 0;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:26px;box-shadow:0 18px 40px -20px rgba(18,39,92,.5);padding:24px 8px}
+.ph .f{display:flex;align-items:center;gap:16px;padding:0 26px;border-right:1px solid #C7D0E6}.ph .f:last-child{border:0}
+.ph .f svg{flex:none;width:54px;height:54px}.ph .f b{display:block;font-weight:600;font-size:17px}.ph .f span{font-size:14px;color:var(--mut)}
+.ph .sec{max-width:1120px;margin:0 auto;padding:60px 28px}
+.ph .sec h3{font-size:clamp(26px,3.4vw,38px);font-weight:700;margin:0 0 6px}
+.ph .sub{color:var(--mut);margin:0 0 28px;max-width:60ch}
+.ph .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.ph .card{background:#fff;border-radius:20px;padding:24px;box-shadow:0 14px 30px -22px rgba(18,39,92,.6);transition:transform .2s}
+.ph .card:hover{transform:translateY(-4px)}
+.ph .card .ic{width:50px;height:50px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:26px;margin-bottom:14px}
+.ph .card h4{margin:0 0 6px;font-size:18px}.ph .card p{margin:0;color:var(--mut);font-size:15px}
+.ph .card .d{font-size:13px;color:var(--blue);font-weight:600}
+.ph .band{background:linear-gradient(120deg,var(--navy),#2450B0);color:#fff;padding:46px 28px;position:relative;overflow:hidden}
+.ph .band::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;border:30px solid rgba(255,255,255,.08)}
+.ph .band .in{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+.ph .band h2{margin:0 0 6px;font-size:clamp(30px,4.4vw,50px);font-weight:800;font-style:italic}
+.ph .crumb{font-size:14px;opacity:.85}.ph .crumb button{text-decoration:underline}
+.ph .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:10px}
+.ph .stats div{background:#fff;border-radius:18px;padding:20px;text-align:center}
+.ph .stats b{display:block;font-size:36px;font-weight:800;color:var(--navy)}.ph .stats span{font-size:14px;color:var(--mut)}
+.ph .two{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.ph .tl{border-left:3px solid #C3D0F0;padding-left:22px;margin:0;list-style:none}
+.ph .tl li{position:relative;margin-bottom:22px}
+.ph .tl li::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--navy);border:3px solid #F4F7FF}
+.ph .tl b{color:var(--blue)}
+.ph .m{display:grid;grid-template-columns:90px 1fr auto;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:16px 22px;margin-bottom:12px;border-left:7px solid var(--blue)}
+.ph .m.n{border-left-color:#E4472B}.ph .m time{font-weight:800;font-size:20px}
+.ph .m small{display:block;color:var(--mut)}.ph .tag{background:#FFC83D;color:#12275C;font-size:13px;font-weight:600;padding:5px 13px;border-radius:999px;white-space:nowrap}
+.ph details{background:#fff;border-radius:16px;margin-bottom:12px;box-shadow:0 12px 26px -22px rgba(18,39,92,.7)}
+.ph summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:600;display:flex;justify-content:space-between;gap:12px}
+.ph summary::-webkit-details-marker{display:none}.ph summary::after{content:"+";font-size:22px;color:var(--blue)}
+.ph details[open] summary::after{content:"–"}.ph details p{margin:0;padding:0 22px 20px;color:var(--mut)}
+.ph .ct{display:grid;grid-template-columns:1fr 1.1fr;gap:30px}
+.ph .ci{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.ph .ci i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--navy);display:grid;place-items:center;font-style:normal;font-size:20px}
+.ph .ci b{display:block}.ph .ci span{color:var(--mut);font-size:15px}
+.ph form{background:#fff;border-radius:22px;padding:28px;display:grid;gap:12px;box-shadow:0 18px 40px -26px rgba(18,39,92,.7)}
+.ph input,.ph textarea,.ph select{font:inherit;padding:13px 15px;border-radius:12px;border:2px solid #D3DBEE;background:#fff;color:var(--ink);width:100%}
+.ph input:focus,.ph textarea:focus{border-color:var(--blue);outline:0}
+.ph .btn{background:var(--navy);color:#fff;padding:14px 26px;border-radius:999px;font-weight:600}
+.ph .ok{font-weight:600;color:#1C7C54;min-height:1.5em}
+.ph .login-box{max-width:440px;margin:0 auto}
+.ph footer{background:#0F2760;color:#C9D5F5;padding:26px 36px;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.ph .splash{position:fixed;inset:0;z-index:99;background:radial-gradient(circle at 50% 40%,#2F5FC4,#12275C);display:grid;place-items:center;text-align:center;color:#fff;transition:opacity .7s,visibility .7s}
+.ph .splash.off{opacity:0;visibility:hidden}
+.ph .splash svg{width:84px;animation:bnc .7s cubic-bezier(.3,.7,.4,1) infinite alternate}
+.ph .splash i{display:block;width:70px;height:10px;border-radius:50%;background:rgba(0,0,0,.3);margin:10px auto 18px;animation:shd .7s infinite alternate}
+.ph .splash b{font-size:28px;font-style:italic;font-weight:800}
+@keyframes bnc{from{transform:translateY(40px)}to{transform:translateY(-40px) rotate(180deg)}}
+@keyframes shd{from{transform:scale(1.2);opacity:.5}to{transform:scale(.5);opacity:.15}}
+.ph .prog{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#FFC83D,#E4472B);z-index:60}
+.ph .up{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;background:#16398A;color:#fff;font-size:22px;box-shadow:0 10px 24px -8px #16398A;opacity:0;transform:translateY(20px);transition:.3s;z-index:50;pointer-events:none}
+.ph .up.on{opacity:1;transform:none;pointer-events:auto}
+.ph .hero svg.scene{transform:translate(var(--px,0),var(--py,0));transition:transform .25s}
+.ph .txt{transform:translate(calc(var(--px,0)*-.5),calc(var(--py,0)*-.5));transition:transform .25s}
+.ph .fly{position:absolute;left:-80px;top:62%;width:72px;height:72px;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 10px 24px -6px rgba(18,39,92,.6);z-index:1;animation:fly 7s ease-in-out infinite}
+@keyframes fly{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(48vw,-250px) rotate(540deg)}100%{transform:translate(98vw,30px) rotate(1080deg)}}
+.ph .rays{position:absolute;left:60%;top:92%;width:900px;height:900px;margin:-450px;border-radius:50%;background:repeating-conic-gradient(rgba(255,240,200,.3) 0 6deg,transparent 6deg 18deg);-webkit-mask-image:radial-gradient(circle,#000,transparent 65%);mask-image:radial-gradient(circle,#000,transparent 65%);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ph .pt{position:absolute;bottom:-10px;border-radius:50%;background:rgba(255,255,255,.75);animation:rise linear infinite}
+@keyframes rise{from{transform:translateY(0);opacity:0}20%{opacity:1}to{transform:translateY(-500px);opacity:0}}
+.ph .more,.ph .btn{position:relative;overflow:hidden}
+.ph .more::after,.ph .btn::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
+.ph .more:hover::after,.ph .btn:hover::after{left:130%}
+.ph .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.ph .rv.in{opacity:1;transform:none}
+.ph .card:hover{box-shadow:0 24px 40px -18px rgba(47,95,196,.7)}
+.ph .sec h3::after{content:"";display:block;width:56px;height:5px;border-radius:5px;background:linear-gradient(90deg,#FFC83D,#E4472B);margin-top:8px}
+.ph .band{background-size:200% 200%;animation:gs 10s ease infinite}
+@keyframes gs{50%{background-position:100% 50%}}
+.ph .mq{overflow:hidden;background:#12275C;color:#fff;padding:16px 0;font-weight:800;font-style:italic;font-size:22px;white-space:nowrap}
+.ph .mq div{display:inline-block;animation:mq 30s linear infinite}
+.ph .mq span{margin:0 26px;font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+.ph .cdw{background:linear-gradient(120deg,#EEF3FF,#D9E4FB);text-align:center}
+.ph .cdw .sub{margin-left:auto;margin-right:auto}
+.ph .cd{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:6px 0}
+.ph .cd div{background:#fff;border-radius:18px;padding:16px 22px;min-width:96px;box-shadow:0 14px 30px -22px rgba(18,39,92,.7)}
+.ph .cd b{display:block;font-size:42px;font-weight:800;color:var(--navy);line-height:1}.ph .cd span{font-size:13px;color:var(--mut)}
+.ph .pl{position:relative;overflow:hidden;background:linear-gradient(160deg,#2F5FC4,#12275C);color:#fff;border-radius:22px;padding:22px;min-height:180px;transition:transform .25s}
+.ph .pl:hover{transform:translateY(-6px) rotate(-1deg)}
+.ph .pl em{position:absolute;right:12px;top:-12px;font-size:96px;font-weight:900;font-style:italic;opacity:.2}
+.ph .pl b{display:block;font-size:19px;margin-top:62px}.ph .pl span{font-size:14px;opacity:.85}
+.ph .tw{overflow-x:auto;border-radius:18px;box-shadow:0 14px 30px -22px rgba(18,39,92,.7)}
+.ph table{width:100%;border-collapse:collapse;background:#fff;min-width:480px}
+.ph th{background:var(--navy);color:#fff;text-align:left;padding:12px 16px;font-size:14px}
+.ph td{padding:12px 16px;border-top:1px solid #E3E9F7}
+.ph tbody tr:first-child td{background:#FFF6D6;font-weight:600}.ph tbody tr:hover td{background:var(--soft)}
+.ph .rl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ph .rl button{background:#fff;border-radius:14px;padding:14px;text-align:center;transition:.2s}
+.ph .rl button:hover,.ph .rl button.on{background:var(--blue);color:#fff;transform:translateY(-3px)}
+.ph .rl b{display:block;font-size:26px}
+.ph .rinfo{margin-top:14px;background:#fff;border-radius:16px;padding:16px 20px;min-height:64px;color:var(--mut)}
+.ph .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.ph .gal button{height:170px;border-radius:20px;font-size:56px;display:grid;place-items:center;transition:transform .25s;position:relative;overflow:hidden}
+.ph .gal button:hover{transform:scale(1.04)}
+.ph .gal small{position:absolute;left:0;right:0;bottom:0;padding:10px;background:linear-gradient(transparent,rgba(0,0,0,.6));font-size:13px;color:#fff}
+.ph .lb{position:fixed;inset:0;background:rgba(10,20,50,.85);z-index:90;display:none;place-items:center;padding:20px}
+.ph .lb.on{display:grid}.ph .lb>div{background:#fff;border-radius:24px;padding:34px;text-align:center;max-width:420px;animation:fi .3s}
+@media(prefers-reduced-motion:reduce){.ph .fly,.ph .rays,.ph .pt,.ph .mq div,.ph .band,.ph .splash svg,.ph .splash i{animation:none}.ph .rv{opacity:1;transform:none}}
+@media(max-width:860px){.ph .top{padding:10px 16px;gap:10px;flex-wrap:wrap}.ph .logo{border:0;padding:0}.ph .nav{order:3;flex-basis:100%}.ph .feat{grid-template-columns:1fr;gap:14px}.ph .f{border:0}.ph .hero{height:560px}.ph .hero svg.scene{width:100%;opacity:.45}.ph .two,.ph .ct{grid-template-columns:1fr}.ph .m{grid-template-columns:1fr auto}.ph .m time{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.ph .v{animation:none}.ph *{transition:none!important}}
+</style>
+
+<div class="ph" id="ph">
+<header class="top">
+<div class="logo"><svg width="46" height="46" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#fff" stroke="#16398A" stroke-width="3"/><path d="M13 30h26v6H13z" fill="#16398A"/><path d="M26 10c5 5 5 10 0 14-5-4-5-9 0-14z" fill="#E4472B"/><path d="M15 29c4-3 8-3 11 0 3-3 7-3 11 0v-5c-4-2-8-2-11 1-3-3-7-3-11-1z" fill="#2F5FC4"/></svg><div><small>TRƯỜNG THPT</small><b>PHƯỚC HÒA</b></div></div>
+<nav class="nav" aria-label="Menu chính"></nav>
+<button class="login" data-go="login"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="8" r="5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg>Đăng nhập</button>
+</header>
+
+<main>
+<!-- TRANG CHỦ -->
+<section class="v on" id="v-home">
+<div class="hero">
+<svg class="scene" viewBox="0 0 700 500" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><radialGradient id="sun"><stop offset="0" stop-color="#FFF1C4"/><stop offset="1" stop-color="#FFF1C4" stop-opacity="0"/></radialGradient></defs>
+<circle cx="250" cy="450" r="150" fill="url(#sun)"/><circle cx="250" cy="450" r="44" fill="#FFE6A6"/>
+<g fill="#fff" opacity=".5"><ellipse cx="190" cy="100" rx="95" ry="14"/><ellipse cx="330" cy="68" rx="70" ry="10"/><ellipse cx="470" cy="130" rx="85" ry="12"/></g>
+<path d="M0 500V420q60-40 120-10t110-20 120 20 130-30 130 20 90-20v120z" fill="#1B2F63" opacity=".8"/>
+<g stroke="#2B3F73" stroke-width="2"><line x1="60" y1="440" x2="60" y2="290"/><path d="M60 290L700 160V245L60 360z" fill="#8AA2D8" fill-opacity=".22"/><path d="M60 320l640-100M60 350l640-95M130 280v118M200 268v112M270 256v106M340 244v98M410 232v90M480 220v82M550 208v70M620 196v58" fill="none" stroke-opacity=".55"/></g>
+<g stroke="#12214A" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="372" cy="165" r="18" fill="#12214A" stroke="none"/><path d="M360 198l-18 82" stroke-width="42"/><path d="M378 190L472 104" stroke-width="15"/><path d="M345 200l-62 20" stroke-width="15"/><path d="M338 280L405 332L398 394" stroke-width="20"/><path d="M342 280l-52 62-10 52" stroke-width="20"/></g>
+<circle cx="522" cy="74" r="24" fill="#E8A83A" stroke="#12214A" stroke-width="3"/><path d="M498 74q24-12 48 0M522 50q12 24 0 48" fill="none" stroke="#12214A" stroke-width="2.5"/>
+<g fill="#12214A"><circle cx="175" cy="350" r="14"/><path d="M175 364l-6 66" stroke="#12214A" stroke-width="30" stroke-linecap="round"/><circle cx="565" cy="338" r="14"/><path d="M565 352l4 78" stroke="#12214A" stroke-width="32" stroke-linecap="round"/></g>
+<text x="592" y="418" font-size="42" font-weight="800" fill="#fff" font-family="Arial">10</text></svg>
+<svg class="ball" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#2F5FC4"/><path d="M4 50q46-24 92 0M50 4q24 46 0 92M16 16q34 20 34 68M84 16q-34 20-34 68" fill="none" stroke="#fff" stroke-width="4"/></svg>
+<div class="txt"><span class="school">THPT Phước Hòa</span><h1>BÓNG CHUYỀN</h1><h2>Kết nối đam mê<span>Lan tỏa tinh thần thể thao</span></h2>
+<a class="more" href="#" data-go="the-thao">Khám phá thêm <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M1 7h21M16 1l6 6-6 6"/></svg></a></div>
+</div>
+<div class="feat">
+<div class="f"><svg viewBox="0 0 60 60" fill="#16398A"><path d="M16 6h28v14c0 9-6 16-14 16S16 29 16 20zM16 10H6c0 10 4 15 11 16zM44 10h10c0 10-4 15-11 16zM27 36h6v10h-6zM18 46h24v8H18z"/><path d="M28 14h4v5h5v4h-5v5h-4v-5h-5v-4h5z" fill="#fff"/></svg><div><b>Phong trào thể thao sôi nổi</b><span>Rèn luyện sức khỏe – Vững bước tương lai</span></div></div>
+<div class="f"><svg viewBox="0 0 60 60" fill="#16398A"><circle cx="30" cy="16" r="8"/><path d="M14 44c0-10 7-17 16-17s16 7 16 17z"/><circle cx="11" cy="24" r="6"/><circle cx="49" cy="24" r="6"/><path d="M0 44c0-8 4-14 11-14 2 0 3 0 5 1-4 4-6 8-6 13zM60 44c0-8-4-14-11-14-2 0-3 0-5 1 4 4 6 8 6 13z"/></svg><div><b>Đội tuyển chất lượng</b><span>Tự tin chinh phục mọi giải đấu</span></div></div>
+<div class="f"><svg viewBox="0 0 60 60" fill="none" stroke="#16398A" stroke-width="3"><circle cx="30" cy="30" r="26"/><path d="M5 30q25-14 50 0M30 4q14 26 0 52M10 12q20 10 20 40M50 12q-20 10-20 40"/></svg><div><b>Tinh thần đoàn kết</b><span>Cùng nhau tỏa sáng</span></div></div>
+</div>
+<div class="sec"><h3>Tin nổi bật</h3><p class="sub">Những hoạt động bóng chuyền mới nhất của nhà trường.</p><div class="grid" id="homeNews"></div>
+<p style="text-align:center;margin-top:26px"><button class="btn" data-go="tin-tuc">Xem tất cả tin tức</button></p></div>
+<div class="band"><div class="in"><h2>Phước Hòa – Nơi những ước mơ bay cao</h2><div class="crumb">Mỗi cú chuyền là một lần học cách tin tưởng đồng đội.</div></div></div>
+</section>
+
+<!-- GIỚI THIỆU -->
+<section class="v" id="v-gioi-thieu"></section>
+<section class="v" id="v-hoat-dong"></section>
+<section class="v" id="v-the-thao"></section>
+<section class="v" id="v-tin-tuc"></section>
+
+<!-- LIÊN HỆ -->
+<section class="v" id="v-lien-he"></section>
+
+<!-- ĐĂNG NHẬP -->
+<section class="v" id="v-login"></section>
+</main>
+<footer><span>© 2026 Trường THPT Phước Hòa</span><span>Phước Hòa – Nơi những ước mơ bay cao</span><a style="color:#FFC83D;font-weight:600;text-decoration:underline" href="https://www.facebook.com/share/1CaCDAdvUo/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook của trường</a></footer>
+</div>
+
+<script>
+(function(){
+var R=document.getElementById("ph");
+var NAV=[["home","Trang chủ"],["gioi-thieu","Giới thiệu"],["hoat-dong","Hoạt động"],["the-thao","Phong trào thể thao"],["tin-tuc","Tin tức"],["lien-he","Liên hệ"]];
+var TITLE={};NAV.forEach(function(n){TITLE[n[0]]=n[1]});TITLE.login="Đăng nhập";
+var NEWS=[["11/10/2026","Khai mạc Giải bóng chuyền học sinh năm học 2026–2027","Giải đấu quy tụ 12 lớp đến từ ba khối, thi đấu theo thể thức vòng tròn tính điểm trong ba tuần. Các trận đấu diễn ra vào giờ ra chơi và chiều thứ Sáu tại sân trường."],
+["18/10/2026","Lớp 12A2 giành hạng nhì toàn trường","Lớp 12A2 xuất sắc giành hạng nhì toàn trường tại giải bóng chuyền học sinh sau một trận chung kết đầy kịch tính."],
+["19/10/2026","Do thật sự gà hay do xui mà thất bại?","Sau trận thua đáng tiếc, nhiều bạn bàn tán: do đội chơi chưa tốt hay do vận may không mỉm cười? Hãy cùng nhìn lại trận đấu và rút kinh nghiệm cho lần sau."],
+["09/11/2026","Ngày hội thể thao chào mừng 20/11","Hoạt động cổ vũ, kéo co và thi đấu bóng chuyền hữu nghị giữa giáo viên và học sinh đã mang lại một buổi sáng nhiều tiếng cười."],
+["30/10/2026","Tập huấn kỹ thuật chuyền bóng cho đội tuyển","Buổi tập huấn tập trung vào kỹ thuật chuyền bóng thấp tay, chuyền hai và phối hợp đội hình khi phòng thủ."]];
+var q=function(s){return R.querySelector(s)};
+function crumb(id){return '<div class="band"><div class="in"><div class="crumb"><button data-go="home">Trang chủ</button> / '+TITLE[id]+'</div><h2>'+TITLE[id]+'</h2></div></div>'}
+// nav
+var nav=q(".nav");NAV.forEach(function(n){var b=document.createElement("button");b.textContent=n[1];b.dataset.go=n[0];nav.appendChild(b)});
+// news
+function newsCard(n,i){return '<div class="card"><div class="ic">🏐</div><div class="d">'+n[0]+'</div><h4>'+n[1]+'</h4></div>'}
+q("#homeNews").innerHTML=NEWS.slice(0,3).map(newsCard).join("");
+// views
+q("#v-gioi-thieu").innerHTML=crumb("gioi-thieu")+'<div class="sec"><div style="max-width:70ch"><div><h3>Bóng chuyền tại Phước Hòa</h3><p>Bóng chuyền là môn thể thao truyền thống của trường. Từ một nhóm học sinh chơi trong giờ ra chơi, phong trào đã phát triển thành câu lạc bộ có đội tuyển nam, đội tuyển nữ và lịch tập luyện đều đặn mỗi tuần.</p><p>Mục tiêu của nhà trường không chỉ là thành tích. Môn bóng chuyền giúp các em rèn sức khỏe, học cách phối hợp với đồng đội và giữ bình tĩnh trong những thời điểm quyết định.</p></div></div>'+
+'<div class="stats" style="margin-top:36px"><div><b>120+</b><span>học sinh tham gia</span></div><div><b>2</b><span>đội tuyển nam, nữ</span></div><div><b>3</b><span>buổi tập mỗi tuần</span></div><div><b>8</b><span>giải đấu mỗi năm</span></div></div></div>';
+var ACT=[["💪","Tập luyện thường xuyên","Ba buổi mỗi tuần dưới sự hướng dẫn của giáo viên thể dục."],["🏆","Giải bóng chuyền học sinh","Giải nội bộ giữa các lớp, tổ chức mỗi học kỳ."],["🤝","Giao hữu liên trường","Thi đấu với các trường bạn để học hỏi kinh nghiệm."],["📣","Đội cổ vũ","Các lớp thi cổ vũ, tạo không khí sôi nổi cho mỗi trận đấu."],["🎓","Lớp kỹ thuật cơ bản","Dạy chuyền bóng, đỡ bóng và phát bóng cho người mới."],["🎉","Ngày hội thể thao","Hoạt động vui chơi và thi đấu giao lưu dịp lễ lớn."]];
+q("#v-hoat-dong").innerHTML=crumb("hoat-dong")+'<div class="sec"><p class="sub">Những hoạt động giúp phong trào bóng chuyền luôn sôi nổi trong suốt năm học.</p><div class="grid">'+ACT.map(function(a){return '<div class="card"><div class="ic">'+a[0]+'</div><h4>'+a[1]+'</h4><p>'+a[2]+'</p></div>'}).join("")+'</div></div>';
+var MT=[["06/12","Lớp 12A1 vs 11A3","Sân trường · 15:30","Trận sắp tới",1],["13/12","Đội tuyển nam vs THPT Tân Hưng","Nhà thi đấu huyện · 08:00","Giao hữu"],["20/12","Chung kết giải học sinh","Sân trường · 14:00","Chung kết"],["10/01","Giải Mùa Xuân – vòng bảng","Nhà thi đấu huyện · 08:00","Giải đấu"]];
+q("#v-the-thao").innerHTML=crumb("the-thao")+'<div class="sec"><h3>Lịch thi đấu</h3><p class="sub">Các trận đấu sắp diễn ra. Mọi người đều được đến cổ vũ.</p>'+MT.map(function(m){return '<div class="m'+(m[4]?' n':'')+'"><time>'+m[0]+'</time><div><b>'+m[1]+'</b><small>'+m[2]+'</small></div><span class="tag">'+m[3]+'</span></div>'}).join("")+
+'<h3 style="margin-top:44px">Thành tích nổi bật</h3><div class="grid" style="margin-top:18px"><div class="card"><div class="ic">🥇</div><h4>Hạng nhất giải học sinh cấp trường</h4><p>Đội nữ, năm học 2025–2026.</p></div><div class="card"><div class="ic">🥈</div><h4>Hạng nhì giao hữu liên trường</h4><p>Đội nam, tháng 11 năm 2026.</p></div><div class="card"><div class="ic">🥉</div><h4>Hạng ba giải cấp huyện</h4><p>Đội nam, năm học 2024–2025.</p></div></div></div>';
+q("#v-tin-tuc").innerHTML=crumb("tin-tuc")+'<div class="sec"><p class="sub">Bấm vào từng tin để đọc nội dung.</p>'+NEWS.map(function(n,i){return '<details'+(i==0?' open':'')+'><summary><span>'+n[1]+'<br><small style="color:#2F5FC4;font-weight:600">'+n[0]+'</small></span></summary><p>'+n[2]+'</p></details>'}).join("")+'</div>';
+q("#v-lien-he").innerHTML=crumb("lien-he")+'<div class="sec"><div class="ct"><div><h3>Thông tin liên hệ</h3><p class="sub">Có thắc mắc về câu lạc bộ hoặc muốn đăng ký tham gia, hãy liên hệ với chúng tôi.</p>'+
+'<div class="ci"><i>📍</i><div><b>Địa chỉ</b><span>Trường THPT Phước Hòa, [số nhà, đường, xã/phường, tỉnh/thành]</span></div></div>'+
+'<div class="ci"><i>📞</i><div><b>Điện thoại</b><span>(0274) 000 0000</span></div></div>'+
+'<div class="ci"><i>✉️</i><div><b>Email</b><span>thptphuochoa@example.edu.vn</span></div></div>'+
+'<div class="ci"><i>🕐</i><div><b>Giờ làm việc</b><span>Thứ Hai – Thứ Sáu: 7:00 – 16:30</span></div></div></div>'+
+'<form id="cf"><input name="n" placeholder="Họ và tên" required aria-label="Họ và tên"><input name="e" type="email" placeholder="Email hoặc số điện thoại" required aria-label="Email"><select aria-label="Chủ đề"><option>Đăng ký câu lạc bộ</option><option>Hỏi về lịch thi đấu</option><option>Góp ý khác</option></select><textarea rows="4" placeholder="Nội dung" required aria-label="Nội dung"></textarea><button class="btn" type="submit">Gửi liên hệ</button><div class="ok" aria-live="polite"></div></form></div></div>';
+q("#v-login").innerHTML=crumb("login")+'<div class="sec"><form class="login-box" id="lf"><h3>Chào mừng trở lại</h3><input placeholder="Tên đăng nhập" required aria-label="Tên đăng nhập"><input type="password" placeholder="Mật khẩu" required aria-label="Mật khẩu"><button class="btn" type="submit">Đăng nhập</button><div class="ok" aria-live="polite"></div></form></div>';
+// ===== EXTRA CONTENT =====
+var BALL='<circle cx="50" cy="50" r="46" fill="#FFC83D" stroke="#12275C" stroke-width="4"/><path d="M4 50q46-24 92 0M50 4q24 46 0 92M16 16q34 20 34 68M84 16q-34 20-34 68" fill="none" stroke="#12275C" stroke-width="4"/>';
+var PL=[["10","Nguyễn Tấn Tài","Thành viên đội tuyển"],["7","Nguyễn Quang Thuận","Thành viên đội tuyển"],["4","Nguyễn Thái Nhựt Huy","Thành viên đội tuyển"],["9","Nguyễn Bình Minh","Thành viên đội tuyển"],["1","Đinh Nguyễn Gia Quý","Thành viên đội tuyển"],["12","Lê Tiến Đạt","Thành viên đội tuyển"]];
+var MQ="";for(var k=0;k<4;k++)MQ+="<span>🏐</span>ĐOÀN KẾT<span>🏐</span>ĐAM MÊ<span>🏐</span>KỶ LUẬT<span>🏐</span>BAY CAO";
+q("#v-home .band").insertAdjacentHTML("beforebegin",
+'<div class="sec"><h3>Gương mặt tiêu biểu</h3><p class="sub">Các thành viên đội tuyển trong mùa giải này.</p><div class="grid">'+PL.map(function(p){return '<div class="pl"><em>'+p[0]+'</em><b>'+p[1]+'</b><span>'+p[2]+'</span></div>'}).join("")+'</div></div>'+
+'<div class="mq" aria-hidden="true"><div>'+MQ+MQ+'</div></div>');
+var NEXT=new Date(2026,11,6,15,30).getTime();
+function tick(){var s=Math.max(0,Math.floor((NEXT-Date.now())/1000)),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60],i=["d","h","m","s"];i.forEach(function(x,n){var e=q("#cd-"+x);if(e)e.textContent=n?("0"+v[n]).slice(-2):v[n]})}
+
+q("#v-gioi-thieu .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Giá trị cốt lõi</h3><div class="grid" style="margin-top:18px"><div class="card"><div class="ic">🤝</div><h4>Đoàn kết</h4><p>Một đội mạnh là khi mọi người cùng chạy vì một quả bóng.</p></div><div class="card"><div class="ic">🔥</div><h4>Đam mê</h4><p>Yêu môn thể thao mình chọn và luyện tập mỗi ngày.</p></div><div class="card"><div class="ic">🛡️</div><h4>Kỷ luật</h4><p>Đúng giờ, tôn trọng luật chơi và tôn trọng đối thủ.</p></div><div class="card"><div class="ic">🌱</div><h4>Phát triển</h4><p>Mỗi trận đấu là một bài học để giỏi hơn hôm qua.</p></div></div><h3 style="margin-top:56px">Ban huấn luyện</h3><div class="grid" style="margin-top:18px"><div class="card"><div class="ic">🧑‍🏫</div><h4>Thầy Phạm Văn Long</h4><p>Ban huấn luyện đội tuyển bóng chuyền.</p></div><div class="card"><div class="ic">🧑‍🏫</div><h4>Thầy Nguyễn Hùng Lẹ</h4><p>Ban huấn luyện đội tuyển bóng chuyền.</p></div><div class="card"><div class="ic">🏃</div><h4>Thầy Hà Thái Cường</h4><p>Ban huấn luyện đội tuyển bóng chuyền.</p></div></div>');
+var GL=[["🏐","Giờ ra chơi sôi động","#2F5FC4,#12275C"],["🏆","Lễ trao giải","#F2A93B,#E4472B"],["📣","Đội cổ vũ","#E4472B,#8A1F3B"],["🤝","Giao hữu liên trường","#1C9A7A,#12275C"],["🌅","Buổi tập chiều","#F7C48B,#6F90DD"],["🎉","Ngày hội 20/11","#8B5CF6,#2F5FC4"]];
+q("#v-hoat-dong .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Khoảnh khắc đẹp</h3><p class="sub">Bấm vào từng ô để xem lớn hơn.</p><div class="gal">'+GL.map(function(g,i){return '<button data-g="'+i+'" style="background:linear-gradient(135deg,'+g[2]+')">'+g[0]+'<small>'+g[1]+'</small></button>'}).join("")+'</div>');
+R.insertAdjacentHTML("beforeend",'<div class="lb" id="lb"><div><div style="font-size:90px" id="lbe"></div><h4 id="lbt" style="margin:8px 0 4px;font-size:22px"></h4><p style="color:#52628C;margin:0 0 18px">Ảnh minh họa, hãy thay bằng ảnh thật của trường.</p><button class="btn" id="lbx">Đóng</button></div></div>');
+var ST=[["12A1",5,5,0,15],["11A3",5,4,1,12],["10A2",5,3,2,9],["12A4",5,2,3,6],["11A1",5,1,4,3],["10A5",5,0,5,0]];
+var RL=[["1","Chuyền hai","Điều phối đợt tấn công và quyết định bóng đến tay ai."],["2","Chủ công","Đập bóng chính từ biên và hỗ trợ đỡ giao bóng."],["3","Phụ công","Chắn bóng ở giữa lưới và đập nhanh."],["4","Đối chuyền","Đập từ biên đối diện chuyền hai, thường ghi nhiều điểm nhất."],["5","Chủ công 2","Đập từ cánh trái và mở đầu các pha phản công."],["6","Libero","Chuyên phòng thủ, mặc áo khác màu và không được đập bóng."]];
+q("#v-the-thao .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Bảng xếp hạng giải học sinh</h3><p class="sub">Cập nhật sau vòng 5.</p><div class="tw"><table><thead><tr><th>Hạng</th><th>Lớp</th><th>Trận</th><th>Thắng</th><th>Thua</th><th>Điểm</th></tr></thead><tbody>'+ST.map(function(r,i){return '<tr><td>'+(i+1)+'</td><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td><b>'+r[4]+'</b></td></tr>'}).join("")+'</tbody></table></div><h3 style="margin-top:56px">Sáu vị trí trên sân</h3><p class="sub">Chạm vào một vị trí để biết vai trò.</p><div class="rl">'+RL.map(function(r,i){return '<button data-r="'+i+'"><b>'+r[0]+'</b>'+r[1]+'</button>'}).join("")+'</div><div class="rinfo" id="rinfo" aria-live="polite">Chọn một vị trí ở trên.</div>');
+q("#v-lien-he .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Câu hỏi thường gặp</h3><div style="margin-top:18px"><details><summary>Tôi chưa biết chơi, có tham gia được không?</summary><p>Được. Câu lạc bộ có lớp kỹ thuật cơ bản dành cho người mới bắt đầu.</p></details><details><summary>Lịch tập luyện như thế nào?</summary><p>Câu lạc bộ tập ba buổi mỗi tuần sau giờ học, các em đăng ký buổi phù hợp với mình.</p></details><details><summary>Cần chuẩn bị gì khi đi tập?</summary><p>Giày thể thao, quần áo gọn gàng và một chai nước. Bóng và lưới do nhà trường chuẩn bị.</p></details></div><p style="margin-top:24px"><a class="btn" style="display:inline-block" href="https://www.google.com/maps/search/THPT+Ph%C6%B0%E1%BB%9Bc+H%C3%B2a" target="_blank" rel="noopener">📍 Chỉ đường trên Google Maps</a></p>');
+R.addEventListener("click",function(e){var g=e.target.closest("[data-g]"),r=e.target.closest("[data-r]");
+if(g){var d=GL[g.dataset.g];q("#lbe").textContent=d[0];q("#lbt").textContent=d[1];q("#lb").classList.add("on")}
+if(e.target.id==="lb"||e.target.id==="lbx")q("#lb").classList.remove("on");
+if(r){R.querySelectorAll(".rl button").forEach(function(b){b.classList.toggle("on",b===r)});var x=RL[r.dataset.r];q("#rinfo").innerHTML="<b>"+x[1]+":</b> "+x[2]}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")q("#lb").classList.remove("on")});
+// ===== EFFECTS =====
+R.insertAdjacentHTML("afterbegin",'<div class="splash" id="sp"><div><svg viewBox="0 0 100 100">'+BALL+'</svg><i></i><b>THPT Phước Hòa</b><div style="opacity:.8;margin-top:4px">Đang khởi động...</div></div></div><div class="prog" id="pg"></div><button class="up" id="up" aria-label="Lên đầu trang">↑</button>');
+setTimeout(function(){q("#sp").classList.add("off")},1700);
+window.addEventListener("scroll",function(){var h=document.documentElement,s=h.scrollTop||document.body.scrollTop,m=h.scrollHeight-h.clientHeight;q("#pg").style.width=(m>0?s/m*100:0)+"%";q("#up").classList.toggle("on",s>400)});
+q("#up").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+var hero=q(".hero");hero.insertAdjacentHTML("afterbegin",'<div class="rays"></div><img class="fly" alt="" src="data:image/jpeg;base64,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">');
+for(var j=0;j<16;j++){var pt=document.createElement("i");pt.className="pt";var sz=3+Math.random()*7;pt.style.cssText="left:"+Math.random()*100+"%;width:"+sz+"px;height:"+sz+"px;animation-duration:"+(6+Math.random()*8)+"s;animation-delay:"+Math.random()*6+"s";hero.appendChild(pt)}
+hero.addEventListener("mousemove",function(e){var r=hero.getBoundingClientRect();hero.style.setProperty("--px",((e.clientX-r.left)/r.width-.5)*-24+"px");hero.style.setProperty("--py",((e.clientY-r.top)/r.height-.5)*-14+"px")});
+var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var el=en.target;io.unobserve(el);el.classList.add("in");setTimeout(function(){el.classList.remove("rv","in");el.style.transitionDelay=""},1000)}})},{threshold:.1}):null;
+function reveal(){if(!io||matchMedia("(prefers-reduced-motion:reduce)").matches)return;R.querySelectorAll(".v.on .card,.v.on .pl,.v.on .m,.v.on details,.v.on .stats div,.v.on .ci,.v.on .tl li,.v.on .cd div,.v.on .gal button,.v.on .tw,.v.on .rl button").forEach(function(el,i){if(el.dataset.r)return;el.dataset.r=1;el.classList.add("rv");el.style.transitionDelay=(i%6)*80+"ms";io.observe(el)})}
+function counters(){R.querySelectorAll(".v.on .stats b:not([data-d])").forEach(function(b){b.dataset.d=1;var t=b.textContent,n=parseInt(t,10),suf=t.replace(/[0-9]/g,""),t0=performance.now();(function f(ts){var p=Math.min((ts-t0)/1400,1);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)})(t0)})}
+// routing
+function go(id){R.querySelectorAll(".v").forEach(function(v){v.classList.toggle("on",v.id==="v-"+id)});
+R.querySelectorAll(".nav button").forEach(function(b){b.classList.toggle("on",b.dataset.go===id)});
+try{window.scrollTo(0,0);R.scrollIntoView()}catch(e){}reveal();counters()}
+R.addEventListener("click",function(e){var t=e.target.closest("[data-go]");if(t){e.preventDefault();go(t.dataset.go)}});
+R.addEventListener("submit",function(e){e.preventDefault();var o=e.target.querySelector(".ok");
+o.textContent=e.target.id==="cf"?"Đã gửi! Chúng tôi sẽ phản hồi trong vòng 2 ngày làm việc.":"Đây là bản mẫu, chức năng đăng nhập chưa được kết nối.";
+if(e.target.id==="cf")e.target.reset()});
+go("home");
+})();
+</script>
+</body>
+</html>
