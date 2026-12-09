@@ -145,6 +145,80 @@
 .ph .fm #who{color:#FFC83D;font-weight:600}
 .ph .mapw{height:420px;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -26px rgba(18,39,92,.7);background:#DCE5F7}
 .ph .mapw iframe{width:100%;height:100%;border:0;display:block}
+.ph .band{position:relative;padding:58px 28px}
+.ph .band::before{content:"🏐";position:absolute;right:7%;bottom:-36px;font-size:180px;opacity:.14;transform:rotate(-14deg);line-height:1}
+.ph .band h2{font-size:clamp(32px,5vw,58px)}
+.ph .crumb:has(button){display:inline-block;background:rgba(255,255,255,.14);padding:5px 16px;border-radius:999px;margin-bottom:14px}
+.ph .bsub{margin:10px 0 0;font-size:18px;opacity:.92;max-width:56ch}
+.ph .sec h3{letter-spacing:-.01em;scroll-margin-top:90px}
+.ph .sec h3[style*="56px"]{padding-top:46px;border-top:1px solid #D9E2F5}
+.ph .sub{font-size:16px}
+.ph .card{position:relative;overflow:hidden;border:1px solid #E3EAF8}
+.ph .card::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,#2F5FC4,#FFC83D);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.ph .card:hover::before{transform:scaleX(1)}
+.ph .card .ic{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#EAF0FF,#D3E1FF)}
+.ph tbody tr:nth-child(even) td{background:#F7F9FF}
+.ph tbody tr:first-child td{background:#FFF6D6}
+.ph details[open]{border-left:5px solid var(--blue);box-shadow:0 16px 30px -20px rgba(47,95,196,.6)}
+.ph summary:hover{color:var(--blue)}
+.ph .note{box-shadow:0 12px 26px -22px rgba(18,39,92,.6)}
+.ph .toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.ph .toc button{background:#fff;border:1px solid #D3DDF3;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;transition:.2s}
+.ph .toc button:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ph .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.16em;color:var(--blue);margin-bottom:10px}
+.ph .vid{background:linear-gradient(180deg,#F4F7FF,#E3ECFF)}
+.ph .vid .sec{display:grid;grid-template-columns:.85fr 1.2fr;gap:56px;align-items:center}
+.ph .vf{position:relative;aspect-ratio:16/9;margin:0 18px 18px 0;border-radius:24px}
+.ph .vf::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:24px;background:linear-gradient(135deg,#2F5FC4,#16398A)}
+.ph .vf>*{position:relative;z-index:1;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -28px rgba(18,39,92,.8)}
+.ph .vf .vp{display:block;width:100%;height:100%;padding:0;background:#12275C center/cover no-repeat}
+.ph .vf .vp::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(10,20,50,.72))}
+.ph .vf .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:#FF5A3C;display:grid;place-items:center;z-index:2;animation:pulse 2s infinite}
+.ph .vf .play::before{content:"";margin-left:6px;border-style:solid;border-width:15px 0 15px 26px;border-color:transparent transparent transparent #fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,60,.6)}70%{box-shadow:0 0 0 26px rgba(255,90,60,0)}100%{box-shadow:0 0 0 0 rgba(255,90,60,0)}}
+.ph .vf .cap{position:absolute;left:22px;bottom:16px;z-index:2;color:#fff;font-weight:600}
+.ph .vf iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:860px){.ph .vid .sec{grid-template-columns:1fr;gap:34px}.ph .band::before{font-size:120px}}
+@media(prefers-reduced-motion:reduce){.ph .vf .play{animation:none}}
+.ph .sec h3{line-height:1.15}
+.ph .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.ph .chips span{background:#fff;border:1px solid #D3DDF3;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.ph .vf iframe{background:#0E1A33}
+.ph .v{background-image:radial-gradient(#D6E0F6 1.3px,transparent 1.3px);background-size:28px 28px}
+.ph .hero{height:580px}
+.ph .hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:112px;background:#16398A;clip-path:polygon(0 100%,100% 8%,100% 100%);z-index:1}
+.ph .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;background:#F4F7FF;clip-path:polygon(0 100%,100% 0,100% 100%);z-index:2}
+.ph .more,.ph .btn{background:linear-gradient(135deg,#16398A,#2F5FC4);box-shadow:0 14px 28px -14px #2F5FC4}
+.ph .sec h3{font-size:clamp(30px,4vw,46px);background:linear-gradient(90deg,#12275C,#2F5FC4);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ph .fw{position:relative}
+.ph .fw.alt{background:linear-gradient(180deg,#E6EEFF,#F4F7FF)}
+.ph .fw.dark{background:radial-gradient(circle at 88% 0,#2F5FC4 0,transparent 46%),#0F2760;color:#fff;overflow:hidden}
+.ph .fw.dark::before{content:"VOLLEYBALL";position:absolute;left:-10px;top:8px;font-size:clamp(70px,14vw,190px);font-weight:900;font-style:italic;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.09);line-height:1;pointer-events:none}
+.ph .fw.dark .sec{position:relative;z-index:1;padding:84px 28px!important}
+.ph .fw.dark h3{background:none;-webkit-text-fill-color:#fff;color:#fff}
+.ph .fw.dark .sub{color:#B9C8EE}
+.ph .fw.dark .pl{background:linear-gradient(160deg,#4B7EF0,#1A3C94);border:1px solid rgba(255,255,255,.2);box-shadow:0 22px 40px -22px #000}
+.ph .fw.steps .grid{counter-reset:n}
+.ph .fw.steps .card::after{counter-increment:n;content:"0" counter(n);position:absolute;right:18px;top:6px;font-size:68px;font-weight:900;font-style:italic;color:#2F5FC4;opacity:.1;line-height:1}
+.ph .v:not(#v-home) .band{padding:66px 28px 104px;clip-path:polygon(0 0,100% 0,100% 78%,0 100%);margin-bottom:-34px}
+.ph .v:not(#v-home) .band::before{bottom:40px}
+.ph footer{padding:44px 36px 20px}
+.ph .fcols{display:grid;grid-template-columns:1.4fr 1fr 1.4fr;gap:34px;padding-bottom:26px;margin-bottom:18px;border-bottom:1px solid rgba(255,255,255,.18)}
+.ph .fcols h5{margin:0 0 12px;color:#fff;font-size:16px}
+.ph .fcols button,.ph .fcols a,.ph .fcols p{display:block;color:#C9D5F5;margin:0 0 7px;font-size:14px;text-align:left}
+.ph .fcols button:hover,.ph .fcols a:hover{color:#FFC83D}
+@media(max-width:860px){.ph .fcols{grid-template-columns:1fr}.ph .hero{height:620px}}
+.ph .band h2{line-height:1.12}
+.ph .vid h3{line-height:1.12}
+.ph .vsolo{position:relative;overflow:hidden;padding:84px 28px;background:radial-gradient(circle at 15% 0,#2F5FC4 0,transparent 52%),radial-gradient(circle at 92% 100%,rgba(228,71,43,.35) 0,transparent 46%),#0F2760}
+.ph .vsolo::before{content:"";position:absolute;inset:34px 28px;border:2px solid rgba(255,255,255,.09);border-radius:34px;pointer-events:none}
+.ph .vsolo::after{content:"";position:absolute;left:50%;top:34px;bottom:34px;width:2px;background:rgba(255,255,255,.05)}
+.ph .vwrap{position:relative;z-index:1;max-width:980px;margin:0 auto}
+.ph .vsolo .vf{margin:0;border-radius:26px}
+.ph .vsolo .vf::before{inset:-14px;border-radius:38px;background:linear-gradient(135deg,#FFC83D,#E4472B,#2F5FC4);filter:blur(24px);opacity:.6}
+.ph .vsolo .vf>*{box-shadow:0 0 0 1px rgba(255,255,255,.2),0 40px 80px -30px #000}
+@media(max-width:860px){.ph .vsolo{padding:48px 16px}.ph .vsolo::before{inset:16px 10px}}
+.ph .vsolo{margin-top:44px}
 </style>
 
 <div class="ph" id="ph">
@@ -208,7 +282,7 @@ var NEWS=[["11/10/2026","Khai mạc Giải bóng chuyền học sinh năm học 
 ["09/11/2026","Ngày hội thể thao chào mừng 20/11","Hoạt động cổ vũ, kéo co và thi đấu bóng chuyền hữu nghị giữa giáo viên và học sinh đã mang lại một buổi sáng nhiều tiếng cười."],
 ["30/10/2026","Tập huấn kỹ thuật chuyền bóng cho đội tuyển","Buổi tập huấn tập trung vào kỹ thuật chuyền bóng thấp tay, chuyền hai và phối hợp đội hình khi phòng thủ."]];
 var q=function(s){return R.querySelector(s)};
-function crumb(id){return '<div class="band"><div class="in"><div class="crumb"><button data-go="home">Trang chủ</button> / '+TITLE[id]+'</div><h2>'+TITLE[id]+'</h2></div></div>'}
+var SUB={"gioi-thieu":"Câu chuyện, giá trị và con người của phong trào bóng chuyền THPT Phước Hòa.","hoat-dong":"Tập luyện, giao lưu và thi đấu quanh năm.","the-thao":"Lịch đấu, bảng xếp hạng, luật chơi và thành tích.","tin-tuc":"Cập nhật những tin tức mới nhất từ câu lạc bộ.","lien-he":"Chúng tôi luôn sẵn sàng lắng nghe bạn.","login":"Đăng nhập để xem lịch và đăng ký giải đấu."};function crumb(id){return '<div class="band"><div class="in"><div class="crumb"><button data-go="home">Trang chủ</button> / '+TITLE[id]+'</div><h2>'+TITLE[id]+'</h2><p class="bsub">'+(SUB[id]||"")+'</p></div></div>'}
 // nav
 var nav=q(".nav");NAV.forEach(function(n){var b=document.createElement("button");b.textContent=n[1];b.dataset.go=n[0];nav.appendChild(b)});
 // news
@@ -281,14 +355,19 @@ q("#v-gioi-thieu .sec").insertAdjacentHTML("beforeend",S("Nội quy câu lạc b
 q("#v-hoat-dong .sec").insertAdjacentHTML("beforeend",S("Hoạt động theo mùa","Mỗi mùa trong năm học đều có một sự kiện riêng.",Gd([["🌸","Giải Mùa Xuân","Giải đấu đầu năm giữa các lớp, không khí rộn ràng sau Tết."],["☀️","Trại hè thể thao","Hoạt động rèn luyện kỹ năng trong những ngày hè."],["🍂","Giải mùa Thu","Giải khai mạc năm học mới, chào đón thành viên mới."],["🎓","Giao lưu cuối năm","Trận đấu giữa học sinh và thầy cô trước kỳ nghỉ hè."]])));
 q("#v-the-thao .sec").insertAdjacentHTML("beforeend",S("Thông số sân và dụng cụ","Các số đo tiêu chuẩn của môn bóng chuyền.",'<div class="tw"><table><thead><tr><th>Hạng mục</th><th>Thông số</th></tr></thead><tbody><tr><td>Kích thước sân</td><td>18 m × 9 m</td></tr><tr><td>Chiều cao lưới (nam)</td><td>2,43 m</td></tr><tr><td>Chiều cao lưới (nữ)</td><td>2,24 m</td></tr><tr><td>Vạch tấn công</td><td>Cách lưới 3 m</td></tr><tr><td>Chu vi bóng</td><td>65 – 67 cm</td></tr></tbody></table></div>')+S("Lỗi thường gặp","Tránh những lỗi này để không mất điểm đáng tiếc.",Gd([["🚫","Chạm lưới","Cầu thủ chạm vào lưới khi đang chơi bóng sẽ bị tính lỗi."],["✋","Bắt giữ bóng","Bóng phải được đánh đi, giữ hoặc ném bóng đều bị phạt."],["🔁","Chạm bóng hai lần liền","Một cầu thủ không được chạm bóng hai lần liên tiếp."],["📏","Giao bóng sai vạch","Chân giẫm vạch cuối sân khi giao bóng sẽ mất quyền giao."]])));
 q("#v-tin-tuc .sec").insertAdjacentHTML("beforeend",S("Tin cũ hơn","Những hoạt động đầu năm học.",D("Khai giảng và thành lập câu lạc bộ năm học mới","05/09/2026","Câu lạc bộ bóng chuyền chính thức hoạt động trở lại sau kỳ nghỉ hè với nhiều thành viên mới.")+D("Tuyển thành viên mới","20/09/2026","Ban huấn luyện tiếp nhận đăng ký của các bạn khối 10 và những bạn muốn thử sức với bóng chuyền.")+D("Buổi tập đầu tiên của học kỳ I","03/10/2026","Các bạn làm quen với nhau, ôn lại kỹ thuật cơ bản và chơi các trận đấu nhỏ.")));
-q("#v-lien-he .ct").insertAdjacentHTML("afterend",S("Bản đồ","Kéo, phóng to và thu nhỏ bản đồ như trên Google Maps.",'<div class="mapw"><iframe title="Bản đồ trường THPT Phước Hòa" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q='+encodeURIComponent("Trường THPT Phước Hòa, Ấp 1B, ĐT741, Phước Hòa")+'&hl=vi&z=16&output=embed"></iframe></div><p style="margin-top:14px"><a class="btn" style="display:inline-block" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent("Trường THPT Phước Hòa, Ấp 1B, ĐT741, Phước Hòa")+'" target="_blank" rel="noopener">Mở trong Google Maps</a></p>'));
+q("#v-lien-he .ct").insertAdjacentHTML("afterend",S("Bản đồ","Kéo, phóng to và thu nhỏ bản đồ như trên Google Maps.",'<div class="mapw"><iframe title="Bản đồ trường THPT Phước Hòa" allowfullscreen referrerpolicy="no-referrer-when-downgrade" data-src="https://www.google.com/maps?q='+encodeURIComponent("Trường THPT Phước Hòa, ĐT741, Phước Hòa, Bình Dương")+'&hl=vi&z=16&output=embed"></iframe></div><p style="margin-top:14px"><a class="btn" style="display:inline-block" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent("Trường THPT Phước Hòa, ĐT741, Phước Hòa, Bình Dương")+'" target="_blank" rel="noopener">Mở trong Google Maps</a> <small style="color:#52628C;margin-left:8px">Nếu bản đồ không hiện, hãy bấm nút này để mở trực tiếp.</small></p>'));
 q("#v-login .sec").insertAdjacentHTML("beforeend",S("Câu hỏi về tài khoản","",D("Ai được cấp tài khoản?","Thông tin","Học sinh và giáo viên của trường sẽ được cấp tài khoản để xem lịch và đăng ký giải đấu.")+D("Tôi đổi mật khẩu ở đâu?","Thông tin","Sau khi đăng nhập, bạn có thể đổi mật khẩu trong phần thông tin cá nhân.")+D("Tôi không đăng nhập được thì sao?","Thông tin","Hãy liên hệ ban huấn luyện hoặc giáo viên chủ nhiệm để được hỗ trợ.")));
 var WHO={"gioi-thieu":"Nguyễn Thái Nhựt Huy","hoat-dong":"Nguyễn Tấn Tài","the-thao":"Nguyễn Quang Thuận","tin-tuc":"Tăng Chí Diễn"};
 function credit(id){var e=q("#who");if(e)e.textContent="Người làm: "+(WHO[id]||"Tăng Chí Diễn")}
+q("#v-home .sec").insertAdjacentHTML("beforebegin",'<div class="vsolo"><div class="vwrap"><div class="vf"><iframe src="https://www.youtube-nocookie.com/embed/5lhqAMor3Vo?rel=0" title="Video bóng chuyền" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div></div>');
+R.addEventListener("click",function(e){var v=e.target.closest("#vp");if(v)v.parentNode.innerHTML='<iframe src="https://www.youtube.com/embed/5lhqAMor3Vo?autoplay=1&rel=0" title="Video của câu lạc bộ" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'});
+["gioi-thieu","hoat-dong","the-thao","tin-tuc","lien-he"].forEach(function(id){var sec=q("#v-"+id+" .sec"),hs=sec.querySelectorAll("h3");if(hs.length<3)return;var t=document.createElement("div");t.className="toc";hs.forEach(function(h){var b=document.createElement("button");b.textContent=h.textContent;b.onclick=function(){h.scrollIntoView({behavior:"smooth",block:"start"})};t.appendChild(b)});sec.insertBefore(t,sec.firstChild)});
+R.querySelectorAll("#v-home > .sec").forEach(function(sec){var h=sec.querySelector("h3"),t=h?h.textContent:"",c=/Gương mặt/.test(t)?"dark":/Vì sao/.test(t)?"alt":/kỹ thuật/.test(t)?"steps":"";var w=document.createElement("div");w.className="fw "+c;sec.parentNode.insertBefore(w,sec);w.appendChild(sec)});
+q("footer").insertAdjacentHTML("afterbegin",'<div class="fcols"><div><h5>THPT Phước Hòa</h5><p>Phước Hòa – Nơi những ước mơ bay cao.</p><p>Kết nối đam mê, lan tỏa tinh thần thể thao.</p></div><div><h5>Liên kết</h5><button data-go="gioi-thieu">Giới thiệu</button><button data-go="hoat-dong">Hoạt động</button><button data-go="the-thao">Phong trào thể thao</button><button data-go="tin-tuc">Tin tức</button><button data-go="lien-he">Liên hệ</button></div><div><h5>Liên hệ</h5><p>Ấp 1B, Đường ĐT741, Xã Phước Hòa, Thành phố Hồ Chí Minh</p><a href="tel:02742244888">0274 2244 888</a><a href="mailto:thpt-phuochoa@sgdbinhduong.edu.vn">thpt-phuochoa@sgdbinhduong.edu.vn</a></div></div>');
 // routing
 function go(id){R.querySelectorAll(".v").forEach(function(v){v.classList.toggle("on",v.id==="v-"+id)});
 R.querySelectorAll(".nav button").forEach(function(b){b.classList.toggle("on",b.dataset.go===id)});
-try{window.scrollTo(0,0);R.scrollIntoView()}catch(e){}reveal();counters();credit(id)}
+try{window.scrollTo(0,0);R.scrollIntoView()}catch(e){}reveal();counters();credit(id);if(id==="lien-he"){var mf=q(".mapw iframe");if(mf&&!mf.getAttribute("src"))setTimeout(function(){mf.setAttribute("width","100%");mf.setAttribute("height","420");mf.setAttribute("src",mf.getAttribute("data-src").replace("https://www.google.com/maps?","https://maps.google.com/maps?"))},150)}}
 R.addEventListener("click",function(e){var t=e.target.closest("[data-go]");if(t){e.preventDefault();go(t.dataset.go)}});
 R.addEventListener("submit",function(e){e.preventDefault();var o=e.target.querySelector(".ok");
 o.textContent=e.target.id==="cf"?"Đã gửi! Chúng tôi sẽ phản hồi trong vòng 2 ngày làm việc.":"Đây là bản mẫu, chức năng đăng nhập chưa được kết nối.";
