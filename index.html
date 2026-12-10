@@ -146,7 +146,7 @@
 .ph .mapw{height:420px;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -26px rgba(18,39,92,.7);background:#DCE5F7}
 .ph .mapw iframe{width:100%;height:100%;border:0;display:block}
 .ph .band{position:relative;padding:58px 28px}
-.ph .band::before{content:"🏐";position:absolute;right:7%;bottom:-36px;font-size:180px;opacity:.14;transform:rotate(-14deg);line-height:1}
+.ph .band::before{content:"";position:absolute;right:7%;bottom:-36px;width:230px;height:230px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2246%22%2F%3E%3Cpath%20d%3D%22M50%204C43%2024%2045%2040%2056%2054%22%2F%3E%3Cpath%20d%3D%22M63%206C56%2025%2058%2040%2067%2053%22%2F%3E%3Cg%20transform%3D%22rotate%28120%2050%2050%29%22%3E%3Cpath%20d%3D%22M50%204C43%2024%2045%2040%2056%2054%22%2F%3E%3Cpath%20d%3D%22M63%206C56%2025%2058%2040%2067%2053%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate%28240%2050%2050%29%22%3E%3Cpath%20d%3D%22M50%204C43%2024%2045%2040%2056%2054%22%2F%3E%3Cpath%20d%3D%22M63%206C56%2025%2058%2040%2067%2053%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/contain no-repeat;opacity:.2;transform:rotate(-14deg)}
 .ph .band h2{font-size:clamp(32px,5vw,58px)}
 .ph .crumb:has(button){display:inline-block;background:rgba(255,255,255,.14);padding:5px 16px;border-radius:999px;margin-bottom:14px}
 .ph .bsub{margin:10px 0 0;font-size:18px;opacity:.92;max-width:56ch}
@@ -178,7 +178,7 @@
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,60,.6)}70%{box-shadow:0 0 0 26px rgba(255,90,60,0)}100%{box-shadow:0 0 0 0 rgba(255,90,60,0)}}
 .ph .vf .cap{position:absolute;left:22px;bottom:16px;z-index:2;color:#fff;font-weight:600}
 .ph .vf iframe{width:100%;height:100%;border:0;display:block}
-@media(max-width:860px){.ph .vid .sec{grid-template-columns:1fr;gap:34px}.ph .band::before{font-size:120px}}
+@media(max-width:860px){.ph .vid .sec{grid-template-columns:1fr;gap:34px}.ph .band::before{width:150px;height:150px}}
 @media(prefers-reduced-motion:reduce){.ph .vf .play{animation:none}}
 .ph .sec h3{line-height:1.15}
 .ph .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
@@ -253,16 +253,32 @@
 .ph .qt span{position:relative;display:block;margin-top:18px;color:#FFC83D;font-weight:600}
 .ph .ctaw{padding:70px 28px}
 .ph .cta{max-width:1120px;margin:0 auto;border-radius:32px;padding:56px;background:linear-gradient(120deg,#FFC83D,#FF8A3D);color:#12275C;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;position:relative;overflow:hidden}
-.ph .cta::after{content:"🏐";position:absolute;right:-20px;bottom:-50px;font-size:230px;opacity:.18;transform:rotate(-14deg);line-height:1}
+.ph .cta::after{content:"";position:absolute;right:-30px;bottom:-60px;width:300px;height:300px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2246%22%2F%3E%3Cpath%20d%3D%22M50%204C43%2024%2045%2040%2056%2054%22%2F%3E%3Cpath%20d%3D%22M63%206C56%2025%2058%2040%2067%2053%22%2F%3E%3Cg%20transform%3D%22rotate%28120%2050%2050%29%22%3E%3Cpath%20d%3D%22M50%204C43%2024%2045%2040%2056%2054%22%2F%3E%3Cpath%20d%3D%22M63%206C56%2025%2058%2040%2067%2053%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate%28240%2050%2050%29%22%3E%3Cpath%20d%3D%22M50%204C43%2024%2045%2040%2056%2054%22%2F%3E%3Cpath%20d%3D%22M63%206C56%2025%2058%2040%2067%2053%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/contain no-repeat;opacity:.35;transform:rotate(-14deg)}
 .ph .cta h2{margin:0 0 10px;font-size:clamp(30px,4.2vw,48px);font-weight:800;font-style:italic;line-height:1.1}
 .ph .cta p{margin:0 0 22px;font-size:17px}
 .ph .cta ul{list-style:none;margin:0;padding:0;position:relative;z-index:1}
 .ph .cta li{background:rgba(255,255,255,.55);border-radius:16px;padding:13px 18px;margin-bottom:10px;font-weight:600}
 @media(max-width:860px){.ph .ab,.ph .cta{grid-template-columns:1fr}.ph .flow{grid-template-columns:1fr 1fr;gap:30px}.ph .st::after{display:none}.ph .cta{padding:34px 24px}}
 @media(prefers-reduced-motion:reduce){.ph .cc .bd{animation:none}}
+.ph .bi{display:inline-block;width:1em;height:1em;vertical-align:-.14em}
+.ph .mq .bi{width:1.1em;height:1.1em}
+.ph .gal button .bi{width:64px;height:64px}
+.ph .fw.dark .card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;box-shadow:none}
+.ph .fw.dark .card p{color:#C3D1F2}
+.ph .fw.dark .card .ic{background:rgba(255,255,255,.16)}
+.ph .fw .sec{padding-top:64px;padding-bottom:64px}
+.ph .fw.dark .sec{padding:84px 28px!important}
+.ph .v>.ctaw:last-child{padding-top:30px}
 </style>
 
-<div class="ph" id="ph">
+<div class="ph" id="ph"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="vg" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#FFE27A"/><stop offset=".55" stop-color="#FFC83D"/><stop offset="1" stop-color="#E59A12"/></radialGradient>
+<radialGradient id="vgb" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#7FA6FF"/><stop offset=".55" stop-color="#2F5FC4"/><stop offset="1" stop-color="#16398A"/></radialGradient>
+<clipPath id="vc"><circle cx="50" cy="50" r="46"/></clipPath>
+<g id="seam"><path d="M50 4C43 24 45 40 56 54"/><path d="M63 6C56 25 58 40 67 53"/></g>
+<symbol id="vb" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="url(#vg)"/><g clip-path="url(#vc)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><use href="#seam"/><use href="#seam" transform="rotate(120 50 50)"/><use href="#seam" transform="rotate(240 50 50)"/></g><ellipse cx="34" cy="26" rx="14" ry="8" transform="rotate(-35 34 26)" fill="#fff" opacity=".28"/><circle cx="50" cy="50" r="46" fill="none" stroke="#12275C" stroke-width="2.6"/></symbol>
+<symbol id="vbb" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="url(#vgb)"/><g clip-path="url(#vc)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><use href="#seam"/><use href="#seam" transform="rotate(120 50 50)"/><use href="#seam" transform="rotate(240 50 50)"/></g><ellipse cx="34" cy="26" rx="14" ry="8" transform="rotate(-35 34 26)" fill="#fff" opacity=".3"/><circle cx="50" cy="50" r="46" fill="none" stroke="#0E1A33" stroke-width="2.6"/></symbol>
+</defs></svg>
 <header class="top">
 <div class="logo"><svg width="46" height="46" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#fff" stroke="#16398A" stroke-width="3"/><path d="M13 30h26v6H13z" fill="#16398A"/><path d="M26 10c5 5 5 10 0 14-5-4-5-9 0-14z" fill="#E4472B"/><path d="M15 29c4-3 8-3 11 0 3-3 7-3 11 0v-5c-4-2-8-2-11 1-3-3-7-3-11-1z" fill="#2F5FC4"/></svg><div><small>TRƯỜNG THPT</small><b>PHƯỚC HÒA</b></div></div>
 <nav class="nav" aria-label="Menu chính"></nav>
@@ -280,17 +296,17 @@
 <path d="M0 500V420q60-40 120-10t110-20 120 20 130-30 130 20 90-20v120z" fill="#1B2F63" opacity=".8"/>
 <g stroke="#2B3F73" stroke-width="2"><line x1="60" y1="440" x2="60" y2="290"/><path d="M60 290L700 160V245L60 360z" fill="#8AA2D8" fill-opacity=".22"/><path d="M60 320l640-100M60 350l640-95M130 280v118M200 268v112M270 256v106M340 244v98M410 232v90M480 220v82M550 208v70M620 196v58" fill="none" stroke-opacity=".55"/></g>
 <g stroke="#12214A" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="372" cy="165" r="18" fill="#12214A" stroke="none"/><path d="M360 198l-18 82" stroke-width="42"/><path d="M378 190L472 104" stroke-width="15"/><path d="M345 200l-62 20" stroke-width="15"/><path d="M338 280L405 332L398 394" stroke-width="20"/><path d="M342 280l-52 62-10 52" stroke-width="20"/></g>
-<circle cx="522" cy="74" r="24" fill="#E8A83A" stroke="#12214A" stroke-width="3"/><path d="M498 74q24-12 48 0M522 50q12 24 0 48" fill="none" stroke="#12214A" stroke-width="2.5"/>
+<use href="#vb" x="494" y="46" width="56" height="56"/>
 <g fill="#12214A"><circle cx="175" cy="350" r="14"/><path d="M175 364l-6 66" stroke="#12214A" stroke-width="30" stroke-linecap="round"/><circle cx="565" cy="338" r="14"/><path d="M565 352l4 78" stroke="#12214A" stroke-width="32" stroke-linecap="round"/></g>
 <text x="592" y="418" font-size="42" font-weight="800" fill="#fff" font-family="Arial">10</text></svg>
-<svg class="ball" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#2F5FC4"/><path d="M4 50q46-24 92 0M50 4q24 46 0 92M16 16q34 20 34 68M84 16q-34 20-34 68" fill="none" stroke="#fff" stroke-width="4"/></svg>
+<svg class="ball" viewBox="0 0 100 100" aria-hidden="true"><use href="#vbb"/></svg>
 <div class="txt"><span class="school">THPT Phước Hòa</span><h1>BÓNG CHUYỀN</h1><h2>Kết nối đam mê<span>Lan tỏa tinh thần thể thao</span></h2>
 <a class="more" href="#" data-go="the-thao">Khám phá thêm <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M1 7h21M16 1l6 6-6 6"/></svg></a></div>
 </div>
 <div class="feat">
 <div class="f"><svg viewBox="0 0 60 60" fill="#16398A"><path d="M16 6h28v14c0 9-6 16-14 16S16 29 16 20zM16 10H6c0 10 4 15 11 16zM44 10h10c0 10-4 15-11 16zM27 36h6v10h-6zM18 46h24v8H18z"/><path d="M28 14h4v5h5v4h-5v5h-4v-5h-5v-4h5z" fill="#fff"/></svg><div><b>Phong trào thể thao sôi nổi</b><span>Rèn luyện sức khỏe – Vững bước tương lai</span></div></div>
 <div class="f"><svg viewBox="0 0 60 60" fill="#16398A"><circle cx="30" cy="16" r="8"/><path d="M14 44c0-10 7-17 16-17s16 7 16 17z"/><circle cx="11" cy="24" r="6"/><circle cx="49" cy="24" r="6"/><path d="M0 44c0-8 4-14 11-14 2 0 3 0 5 1-4 4-6 8-6 13zM60 44c0-8-4-14-11-14-2 0-3 0-5 1 4 4 6 8 6 13z"/></svg><div><b>Đội tuyển chất lượng</b><span>Tự tin chinh phục mọi giải đấu</span></div></div>
-<div class="f"><svg viewBox="0 0 60 60" fill="none" stroke="#16398A" stroke-width="3"><circle cx="30" cy="30" r="26"/><path d="M5 30q25-14 50 0M30 4q14 26 0 52M10 12q20 10 20 40M50 12q-20 10-20 40"/></svg><div><b>Tinh thần đoàn kết</b><span>Cùng nhau tỏa sáng</span></div></div>
+<div class="f"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#vbb"/></svg><div><b>Tinh thần đoàn kết</b><span>Cùng nhau tỏa sáng</span></div></div>
 </div>
 <div class="sec"><h3>Tin nổi bật</h3><p class="sub">Những hoạt động bóng chuyền mới nhất của nhà trường.</p><div class="grid" id="homeNews"></div>
 <p style="text-align:center;margin-top:26px"><button class="btn" data-go="tin-tuc">Xem tất cả tin tức</button></p></div>
@@ -327,7 +343,7 @@ var SUB={"gioi-thieu":"Câu chuyện, giá trị và con người của phong tr
 // nav
 var nav=q(".nav");NAV.forEach(function(n){var b=document.createElement("button");b.textContent=n[1];b.dataset.go=n[0];nav.appendChild(b)});
 // news
-function newsCard(n,i){return '<div class="card"><div class="ic">🏐</div><div class="d">'+n[0]+'</div><h4>'+n[1]+'</h4></div>'}
+function newsCard(n,i){return '<div class="card"><div class="ic"><svg class="bi" viewBox="0 0 100 100"><use href="#vb"/></svg></div><div class="d">'+n[0]+'</div><h4>'+n[1]+'</h4></div>'}
 q("#homeNews").innerHTML=NEWS.slice(0,3).map(newsCard).join("");
 // views
 q("#v-gioi-thieu").innerHTML=crumb("gioi-thieu")+'<div class="sec"><div style="max-width:70ch"><div><h3>Bóng chuyền tại Phước Hòa</h3><p>Bóng chuyền là môn thể thao truyền thống của trường. Từ một nhóm học sinh chơi trong giờ ra chơi, phong trào đã phát triển thành câu lạc bộ có đội tuyển nam, đội tuyển nữ và lịch tập luyện đều đặn mỗi tuần.</p><p>Mục tiêu của nhà trường không chỉ là thành tích. Môn bóng chuyền giúp các em rèn sức khỏe, học cách phối hợp với đồng đội và giữ bình tĩnh trong những thời điểm quyết định.</p></div></div>'+
@@ -346,9 +362,9 @@ q("#v-lien-he").innerHTML=crumb("lien-he")+'<div class="sec"><div class="ct"><di
 '<form id="cf"><input name="n" placeholder="Họ và tên" required aria-label="Họ và tên"><input name="e" type="email" placeholder="Email hoặc số điện thoại" required aria-label="Email"><select aria-label="Chủ đề"><option>Đăng ký câu lạc bộ</option><option>Hỏi về lịch thi đấu</option><option>Góp ý khác</option></select><textarea rows="4" placeholder="Nội dung" required aria-label="Nội dung"></textarea><button class="btn" type="submit">Gửi liên hệ</button><div class="ok" aria-live="polite"></div></form></div></div>';
 q("#v-login").innerHTML=crumb("login")+'<div class="sec"><form class="login-box" id="lf"><h3>Chào mừng trở lại</h3><input placeholder="Tên đăng nhập" required aria-label="Tên đăng nhập"><input type="password" placeholder="Mật khẩu" required aria-label="Mật khẩu"><button class="btn" type="submit">Đăng nhập</button><div class="ok" aria-live="polite"></div></form></div>';
 // ===== EXTRA CONTENT =====
-var BALL='<circle cx="50" cy="50" r="46" fill="#FFC83D" stroke="#12275C" stroke-width="4"/><path d="M4 50q46-24 92 0M50 4q24 46 0 92M16 16q34 20 34 68M84 16q-34 20-34 68" fill="none" stroke="#12275C" stroke-width="4"/>';
+var BALL='<use href="#vb"/>';
 var PL=[["10","Nguyễn Tấn Tài","Thành viên đội tuyển"],["7","Nguyễn Quang Thuận","Thành viên đội tuyển"],["4","Nguyễn Thái Nhựt Huy","Thành viên đội tuyển"],["9","Nguyễn Bình Minh","Thành viên đội tuyển"],["1","Đinh Nguyễn Gia Quý","Thành viên đội tuyển"],["12","Lê Tiến Đạt","Thành viên đội tuyển"]];
-var MQ="";for(var k=0;k<4;k++)MQ+="<span>🏐</span>ĐOÀN KẾT<span>🏐</span>ĐAM MÊ<span>🏐</span>KỶ LUẬT<span>🏐</span>BAY CAO";
+var MQ="";for(var k=0;k<4;k++)MQ+="<span><svg class='bi' viewBox='0 0 100 100'><use href='#vb'/></svg></span>ĐOÀN KẾT<span><svg class='bi' viewBox='0 0 100 100'><use href='#vb'/></svg></span>ĐAM MÊ<span><svg class='bi' viewBox='0 0 100 100'><use href='#vb'/></svg></span>KỶ LUẬT<span><svg class='bi' viewBox='0 0 100 100'><use href='#vb'/></svg></span>BAY CAO";
 q("#v-home .band").insertAdjacentHTML("beforebegin",
 '<div class="sec"><h3>Gương mặt tiêu biểu</h3><p class="sub">Các thành viên đội tuyển trong mùa giải này.</p><div class="grid">'+PL.map(function(p){return '<div class="pl"><em>'+p[0]+'</em><b>'+p[1]+'</b><span>'+p[2]+'</span></div>'}).join("")+'</div></div>'+
 '<div class="mq" aria-hidden="true"><div>'+MQ+MQ+'</div></div>');
@@ -356,7 +372,7 @@ var NEXT=new Date(2026,11,6,15,30).getTime();
 function tick(){var s=Math.max(0,Math.floor((NEXT-Date.now())/1000)),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60],i=["d","h","m","s"];i.forEach(function(x,n){var e=q("#cd-"+x);if(e)e.textContent=n?("0"+v[n]).slice(-2):v[n]})}
 
 q("#v-gioi-thieu .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Giá trị cốt lõi</h3><div class="grid" style="margin-top:18px"><div class="card"><div class="ic">🤝</div><h4>Đoàn kết</h4><p>Một đội mạnh là khi mọi người cùng chạy vì một quả bóng.</p></div><div class="card"><div class="ic">🔥</div><h4>Đam mê</h4><p>Yêu môn thể thao mình chọn và luyện tập mỗi ngày.</p></div><div class="card"><div class="ic">🛡️</div><h4>Kỷ luật</h4><p>Đúng giờ, tôn trọng luật chơi và tôn trọng đối thủ.</p></div><div class="card"><div class="ic">🌱</div><h4>Phát triển</h4><p>Mỗi trận đấu là một bài học để giỏi hơn hôm qua.</p></div></div><h3 style="margin-top:56px">Ban huấn luyện</h3><div class="grid" style="margin-top:18px"><div class="card"><div class="ic">🧑‍🏫</div><h4>Thầy Phạm Văn Long</h4><p>Ban huấn luyện đội tuyển bóng chuyền.</p></div><div class="card"><div class="ic">🧑‍🏫</div><h4>Thầy Nguyễn Hùng Lẹ</h4><p>Ban huấn luyện đội tuyển bóng chuyền.</p></div><div class="card"><div class="ic">🏃</div><h4>Thầy Hà Thái Cường</h4><p>Ban huấn luyện đội tuyển bóng chuyền.</p></div></div>');
-var GL=[["🏐","Giờ ra chơi sôi động","#2F5FC4,#12275C"],["🏆","Lễ trao giải","#F2A93B,#E4472B"],["📣","Đội cổ vũ","#E4472B,#8A1F3B"],["🤝","Giao hữu liên trường","#1C9A7A,#12275C"],["🌅","Buổi tập chiều","#F7C48B,#6F90DD"],["🎉","Ngày hội 20/11","#8B5CF6,#2F5FC4"]];
+var GL=[["<svg class='bi' viewBox='0 0 100 100'><use href='#vb'/></svg>","Giờ ra chơi sôi động","#2F5FC4,#12275C"],["🏆","Lễ trao giải","#F2A93B,#E4472B"],["📣","Đội cổ vũ","#E4472B,#8A1F3B"],["🤝","Giao hữu liên trường","#1C9A7A,#12275C"],["🌅","Buổi tập chiều","#F7C48B,#6F90DD"],["🎉","Ngày hội 20/11","#8B5CF6,#2F5FC4"]];
 q("#v-hoat-dong .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Khoảnh khắc đẹp</h3><p class="sub">Bấm vào từng ô để xem lớn hơn.</p><div class="gal">'+GL.map(function(g,i){return '<button data-g="'+i+'" style="background:linear-gradient(135deg,'+g[2]+')">'+g[0]+'<small>'+g[1]+'</small></button>'}).join("")+'</div>');
 R.insertAdjacentHTML("beforeend",'<div class="lb" id="lb"><div><div style="font-size:90px" id="lbe"></div><h4 id="lbt" style="margin:8px 0 4px;font-size:22px"></h4><p style="color:#52628C;margin:0 0 18px">Ảnh minh họa, hãy thay bằng ảnh thật của trường.</p><button class="btn" id="lbx">Đóng</button></div></div>');
 var ST=[["12A1",5,5,0,15],["11A3",5,4,1,12],["10A2",5,3,2,9],["12A4",5,2,3,6],["11A1",5,1,4,3],["10A5",5,0,5,0]];
@@ -364,7 +380,7 @@ var RL=[["1","Chuyền hai","Điều phối đợt tấn công và quyết đị
 q("#v-the-thao .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Bảng xếp hạng giải học sinh</h3><p class="sub">Cập nhật sau vòng 5.</p><div class="tw"><table><thead><tr><th>Hạng</th><th>Lớp</th><th>Trận</th><th>Thắng</th><th>Thua</th><th>Điểm</th></tr></thead><tbody>'+ST.map(function(r,i){return '<tr><td>'+(i+1)+'</td><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td><b>'+r[4]+'</b></td></tr>'}).join("")+'</tbody></table></div><h3 style="margin-top:56px">Sáu vị trí trên sân</h3><p class="sub">Chạm vào một vị trí để biết vai trò.</p><div class="rl">'+RL.map(function(r,i){return '<button data-r="'+i+'"><b>'+r[0]+'</b>'+r[1]+'</button>'}).join("")+'</div><div class="rinfo" id="rinfo" aria-live="polite">Chọn một vị trí ở trên.</div>');
 q("#v-lien-he .sec").insertAdjacentHTML("beforeend",'<h3 style="margin-top:56px">Câu hỏi thường gặp</h3><div style="margin-top:18px"><details><summary>Tôi chưa biết chơi, có tham gia được không?</summary><p>Được. Câu lạc bộ có lớp kỹ thuật cơ bản dành cho người mới bắt đầu.</p></details><details><summary>Lịch tập luyện như thế nào?</summary><p>Câu lạc bộ tập ba buổi mỗi tuần sau giờ học, các em đăng ký buổi phù hợp với mình.</p></details><details><summary>Cần chuẩn bị gì khi đi tập?</summary><p>Giày thể thao, quần áo gọn gàng và một chai nước. Bóng và lưới do nhà trường chuẩn bị.</p></details></div><p style="margin-top:24px"><a class="btn" style="display:inline-block" href="https://www.google.com/maps/search/THPT+Ph%C6%B0%E1%BB%9Bc+H%C3%B2a" target="_blank" rel="noopener">📍 Chỉ đường trên Google Maps</a></p>');
 R.addEventListener("click",function(e){var g=e.target.closest("[data-g]"),r=e.target.closest("[data-r]");
-if(g){var d=GL[g.dataset.g];q("#lbe").textContent=d[0];q("#lbt").textContent=d[1];q("#lb").classList.add("on")}
+if(g){var d=GL[g.dataset.g];q("#lbe").innerHTML=d[0];q("#lbt").textContent=d[1];q("#lb").classList.add("on")}
 if(e.target.id==="lb"||e.target.id==="lbx")q("#lb").classList.remove("on");
 if(r){R.querySelectorAll(".rl button").forEach(function(b){b.classList.toggle("on",b===r)});var x=RL[r.dataset.r];q("#rinfo").innerHTML="<b>"+x[1]+":</b> "+x[2]}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")q("#lb").classList.remove("on")});
@@ -411,6 +427,22 @@ q("#v-home .mq").insertAdjacentHTML("beforebegin",'<div class="qt"><p>Không ai 
 q("#v-home .mq").insertAdjacentHTML("afterend",'<div class="ctaw"><div class="cta"><div><h2>Sẵn sàng ra sân cùng chúng mình?</h2><p>Đăng ký một buổi tập thử miễn phí và cảm nhận không khí của câu lạc bộ.</p><button class="btn" data-go="lien-he">Đăng ký tập thử</button></div><ul><li>✔ Tập thử miễn phí</li><li>✔ Không cần kinh nghiệm</li><li>✔ Có thầy cô hướng dẫn</li></ul></div></div>');
 R.querySelectorAll("#v-home > .sec").forEach(function(sec){var h=sec.querySelector("h3"),t=h?h.textContent:"",c=/Gương mặt/.test(t)?"dark":/Vì sao/.test(t)?"alt":/kỹ thuật/.test(t)?"steps":"";var w=document.createElement("div");w.className="fw "+c;sec.parentNode.insertBefore(w,sec);w.appendChild(sec)});
 q("footer").insertAdjacentHTML("afterbegin",'<div class="fcols"><div><h5>THPT Phước Hòa</h5><p>Phước Hòa – Nơi những ước mơ bay cao.</p><p>Kết nối đam mê, lan tỏa tinh thần thể thao.</p></div><div><h5>Liên kết</h5><button data-go="gioi-thieu">Giới thiệu</button><button data-go="hoat-dong">Hoạt động</button><button data-go="the-thao">Phong trào thể thao</button><button data-go="tin-tuc">Tin tức</button><button data-go="lien-he">Liên hệ</button></div><div><h5>Liên hệ</h5><p>Ấp 1B, Đường ĐT741, Xã Phước Hòa, Thành phố Hồ Chí Minh</p><a href="tel:02742244888">0274 2244 888</a><a href="mailto:thpt-phuochoa@sgdbinhduong.edu.vn">thpt-phuochoa@sgdbinhduong.edu.vn</a></div></div>');
+// ===== HOAN THIEN TRANG CON =====
+var CTA=q("#v-home .ctaw").outerHTML,CL=q("#v-home .cc").cloneNode(true);
+var gt=q("#v-gioi-thieu .sec > div[style*='70ch']");
+if(gt){var ab0=document.createElement("div");ab0.className="ab";gt.parentNode.insertBefore(ab0,gt);gt.removeAttribute("style");ab0.appendChild(gt);ab0.appendChild(CL)}
+var DK=["Sứ mệnh","Lịch hoạt động","Luật chơi","Thông báo","Người phụ trách"];
+["gioi-thieu","hoat-dong","the-thao","tin-tuc","lien-he","login"].forEach(function(id){
+var sec=q("#v-"+id+" .sec");if(!sec)return;
+var kids=Array.prototype.slice.call(sec.children),gs=[],cur=[];
+kids.forEach(function(c){if(c.tagName==="H3"&&cur.some(function(x){return !x.classList.contains("toc")})){gs.push(cur);cur=[]}cur.push(c)});
+gs.push(cur);var par=sec.parentNode;
+gs.forEach(function(g,i){var hh=g.filter(function(x){return x.tagName==="H3"})[0]||(g[0].querySelector&&g[0].querySelector("h3"));var t=hh?hh.textContent:"";
+var cls=DK.some(function(d){return t.indexOf(d)>-1})?"dark":(i%2?"alt":"");
+var fw=document.createElement("div");fw.className="fw "+cls;var inn=document.createElement("div");inn.className="sec";
+g.forEach(function(c){if(c.tagName==="H3")c.removeAttribute("style");inn.appendChild(c)});fw.appendChild(inn);par.insertBefore(fw,sec)});
+par.removeChild(sec);
+if(id!=="lien-he"&&id!=="login")par.insertAdjacentHTML("beforeend",CTA)});
 // routing
 function go(id){R.querySelectorAll(".v").forEach(function(v){v.classList.toggle("on",v.id==="v-"+id)});
 R.querySelectorAll(".nav button").forEach(function(b){b.classList.toggle("on",b.dataset.go===id)});
